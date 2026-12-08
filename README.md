@@ -1,6 +1,6 @@
 # microthumbstudio.com
 
-Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261208_v1**.
+Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261208_v2**.
 
 Plain static files, hosted free on GitHub Pages. Main address https://www.microthumbstudio.com (the bare microthumbstudio.com forwards to it).
 
