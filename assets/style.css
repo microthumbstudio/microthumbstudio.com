@@ -80,3 +80,8 @@ footer a{color:var(--muted)}
   .btn{font-size:15px;padding:12px 14px;max-width:100%;overflow-wrap:anywhere}
   .panel{padding:18px}
 }
+
+/* v5: screenshot gallery (swipe sideways on phones) */
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.shots img{height:520px;width:auto;flex:none;border-radius:24px;border:1px solid var(--line);scroll-snap-align:start;background:var(--panel)}
+@media(max-width:620px){.shots img{height:440px}}

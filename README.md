@@ -1,6 +1,6 @@
 # microthumbstudio.com
 
-Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261215_v4** (v4: Lab Buddies page updated to the polished game - final app icon, final mascots, 1,000 levels and new features).
+Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261215_v5** (v4: Lab Buddies page updated to the polished game - final app icon, final mascots, 1,000 levels and new features; v5: screenshot gallery, `assets/shots/`).
 
 Plain static files, hosted free on GitHub Pages. Main address https://www.microthumbstudio.com (the bare microthumbstudio.com forwards to it).
 
