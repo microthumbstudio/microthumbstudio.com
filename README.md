@@ -1,6 +1,6 @@
 # microthumbstudio.com
 
-Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261215_v6** (v6: Lab Buddies privacy policy names the two ad kinds - ads between levels and optional reward ads - and Remove ads no longer mentions banners; v4: Lab Buddies page updated to the polished game - final app icon, final mascots, 1,000 levels and new features; v5: screenshot gallery, `assets/shots/`).
+Website of Micro Thumb Studio (a brand of OXRABBIT CO., LTD.). Version **SITE-20261216_v7** (v7: new screenshots from the game's Screenshot tour - Home, a level, Level complete, Daily puzzles, Trophy Room; the old 6 removed; v6: Lab Buddies privacy policy names the two ad kinds - ads between levels and optional reward ads - and Remove ads no longer mentions banners; v4: Lab Buddies page updated to the polished game - final app icon, final mascots, 1,000 levels and new features; v5: screenshot gallery, `assets/shots/`).
 
 Plain static files, hosted free on GitHub Pages. Main address https://www.microthumbstudio.com (the bare microthumbstudio.com forwards to it).
 
